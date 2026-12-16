@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" role="img" aria-labelledby="t">
+<title id="t">Ismail Ziyaadh: I build the screen, the app in your hand, and the server behind it.</title>
+<style>
+.h{font:800 52px/1 'Bricolage Grotesque','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;letter-spacing:-2px;fill:#ECEEF1}
+.m{font:500 15px ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#9CA3AF}
+.a{fill:#C4F23A}
+.slot{animation:slot 10s cubic-bezier(.7,0,.2,1) infinite}
+.pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.caret{animation:blink 1.1s steps(1,end) infinite}
+@keyframes slot{0.0%,21.0%{transform:translateY(0px)}25.0%,46.0%{transform:translateY(-60px)}50.0%,71.0%{transform:translateY(-120px)}75.0%,96.0%{transform:translateY(-180px)}100%{transform:translateY(-240px)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}80%,100%{transform:scale(3.4);opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.slot,.pulse,.caret{animation:none}.pulse{opacity:0}}
+</style>
+<defs>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#2A2F38"/></pattern>
+<linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop offset=".35" stop-color="#0A0B0D"/><stop offset="1" stop-color="#0A0B0D" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="0" y="0" width="420" height="60"/></clipPath>
+</defs>
+<rect x=".5" y=".5" width="839" height="379" rx="14" fill="#0A0B0D" stroke="#23272E"/>
+<rect x="1" y="1" width="838" height="378" rx="14" fill="url(#d)"/>
+<rect x="1" y="1" width="838" height="378" rx="14" fill="url(#f)"/>
+<circle class="a pulse" cx="46" cy="45" r="5"/><circle class="a" cx="46" cy="45" r="5"/>
+<text class="m" x="64" y="50" style="fill:#ECEEF1">~/ismail</text>
+<text class="m" x="800" y="50" text-anchor="end">Malé, Maldives</text>
+<text class="h" x="38" y="132">I build the screen,</text>
+<text class="h" x="38" y="192">the app in your hand,</text>
+<text class="h" x="38" y="252" textLength="176" lengthAdjust="spacingAndGlyphs">and the</text>
+<text class="h" x="38" y="312">behind it.</text>
+<g transform="translate(232 206)" clip-path="url(#c)"><g class="slot h" style="fill:#C4F23A"><text y="46">server</text><text y="106">backend</text><text y="166">database</text><text y="226">API</text><text y="286">server</text></g></g>
+<text class="m" x="40" y="352"><tspan class="a">$</tspan> status: open to new work <tspan class="a caret">█</tspan></text>
+</svg>
