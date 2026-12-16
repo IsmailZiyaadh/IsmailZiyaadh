@@ -39,4 +39,4 @@ Hi, I'm Ismail, a full-stack developer in Malé, Maldives. By day I'm at **Backs
 | [travel-tracker](https://github.com/IsmailZiyaadh/travel-tracker) | Web app that records the countries you have visited | Node.js, Express, PostgreSQL |
 | [supermarket](https://github.com/IsmailZiyaadh/supermarket) | Checkout simulation in which each customer joins the shortest queue | Java |
 
-I'm open to freelance projects and new roles. [Get in touch](https://ismailziyaadh.vercel.app/#contact).
+I'm open to freelance work. [Get in touch](https://ismailziyaadh.vercel.app/#contact).
