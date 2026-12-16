@@ -4,7 +4,7 @@
 
 Hi, I'm Ismail, a full-stack developer in Malé, Maldives. By day I'm at **Backslash Lab** building **BoltHR**, an HR platform for enterprises, across the React app and the Django API behind it. Alongside that I take on client projects and build products for the Maldives.
 
-**[Portfolio](https://ismailziyaadh.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/ismail-ziyaadh-3295192b7)** &nbsp;·&nbsp; **[Work with me](https://ismailziyaadh.vercel.app/#contact)**
+**[Portfolio](https://ismailziyaadh.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/ismail-ziyaadh-3295192b7)** &nbsp;·&nbsp; **[Work GitHub](https://github.com/issseyy)** &nbsp;·&nbsp; **[Work with me](https://ismailziyaadh.vercel.app/#contact)**
 
 ## Things you can open right now
 
