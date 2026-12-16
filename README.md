@@ -2,7 +2,7 @@
   <img src="assets/header.svg" width="100%" alt="Ismail Ziyaadh. I build the screen, the app in your hand, and the server behind it. Open to new work.">
 </a>
 
-Hi, I'm Ismail, a full-stack developer in Malé, Maldives. By day I'm at **Backslash Lab** building **BoltHR**, an HR platform for enterprises, across the React app and the Django API behind it. On the side I build things for clients, and things I wish existed here.
+Hi, I'm Ismail, a full-stack developer in Malé, Maldives. By day I'm at **Backslash Lab** building **BoltHR**, an HR platform for enterprises, across the React app and the Django API behind it. Alongside that I take on client projects and build products for the Maldives.
 
 **[Portfolio](https://ismailziyaadh.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/ismail-ziyaadh-3295192b7)** &nbsp;·&nbsp; **[Work with me](https://ismailziyaadh.vercel.app/#contact)**
 
@@ -31,10 +31,12 @@ Hi, I'm Ismail, a full-stack developer in Malé, Maldives. By day I'm at **Backs
 
 <img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, Python, Java, C++, PHP, Go, Node.js, Django, Git, React, React Native, Next.js, Vite, Tailwind CSS, Postgres, MySQL, MongoDB, Prisma and Docker">
 
-## Where it started
+## Earlier projects
 
-- [facial-feature-recognition](https://github.com/IsmailZiyaadh/facial-feature-recognition): finds and labels the features of a face, in Python
-- [travel-tracker](https://github.com/IsmailZiyaadh/travel-tracker): mark the countries you've visited, built to learn Postgres
-- [supermarket](https://github.com/IsmailZiyaadh/supermarket): a Java simulation where every customer joins the shortest queue
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [facial-feature-recognition](https://github.com/IsmailZiyaadh/facial-feature-recognition) | Desktop app that detects facial features in a photo, labels them and saves the result | Python, OpenCV, Dlib |
+| [travel-tracker](https://github.com/IsmailZiyaadh/travel-tracker) | Web app that records the countries you have visited | Node.js, Express, PostgreSQL |
+| [supermarket](https://github.com/IsmailZiyaadh/supermarket) | Checkout simulation in which each customer joins the shortest queue | Java |
 
-Coding is kinda fun. CSS still sucks.
+I'm open to freelance projects and new roles. [Get in touch](https://ismailziyaadh.vercel.app/#contact).
